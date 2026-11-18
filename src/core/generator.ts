@@ -38,6 +38,7 @@ export function getFittingShapes(board: BoardGrid): ShapeDefinition[] {
  * Categorizes shapes into small (1-3 cells), medium (4 cells), and large (5+ cells).
  */
 export function pickRandomShape(pool: readonly ShapeDefinition[] = SHAPES): ShapeDefinition {
+  if (!pool || pool.length === 0) return SHAPES[0];
   const index = Math.floor(Math.random() * pool.length);
   return pool[index];
 }

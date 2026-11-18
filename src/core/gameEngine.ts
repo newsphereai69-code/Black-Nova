@@ -8,6 +8,7 @@ import {
 import { generatePieceBatch } from './generator';
 import {
   calculatePlacementPoints,
+  calculateComboBonus,
   evaluateLineClear,
 } from './scoring';
 import {
@@ -206,7 +207,7 @@ export function executeMove(
     if (newCombo > 1) {
       onEvent?.({
         type: 'COMBO',
-        payload: { comboCount: newCombo, bonusPoints: lineClear.pointsEarned - placementPoints },
+        payload: { comboCount: newCombo, bonusPoints: calculateComboBonus(newCombo, linesClearedThisMove) },
       });
     }
   }

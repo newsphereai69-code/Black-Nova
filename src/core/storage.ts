@@ -80,7 +80,10 @@ export function loadSavedGameState(): GameState | null {
       !parsed ||
       !Array.isArray(parsed.board) ||
       parsed.board.length !== 8 ||
+      !parsed.board.every((row) => Array.isArray(row) && row.length === 8) ||
       !Array.isArray(parsed.currentBatch) ||
+      parsed.currentBatch.length !== 3 ||
+      typeof parsed.score !== 'number' ||
       parsed.isGameOver
     ) {
       return null;
