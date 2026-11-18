@@ -1,0 +1,32 @@
+:root {
+  --color-bg: #0b0d19;
+  --color-surface: #141829;
+  --color-border: #232b47;
+  --color-text-main: #f0f4fc;
+  --color-text-muted: #7e8ba8;
+  
+  /* Nova Cosmic Palette */
+  --nova-cyan: #00f0ff;
+  --nova-magenta: #ff007f;
+  --nova-amber: #ffaa00;
+  --nova-violet: #8a2be2;
+  --nova-emerald: #00f5a0;
+  --nova-crimson: #ff3366;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--color-bg);
+  color: var(--color-text-main);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
